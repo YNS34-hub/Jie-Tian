@@ -33,8 +33,16 @@
 - [ ] 写完文档  
 - [ ] 修完所有 bug（永远不会完成）
 
+
+## 📬 联系撒旦
+
+> 如果你敢，可以来找我
+
+| 平台 | 地址 |
+|------|------|
+| 📧 邮箱 | satan@hell.com |
+| 🐙 GitHub | [@YNS34-hub](https://github.com/YNS34-hub) |
+| 💬 微信 | xxxxxxxx |
+| 📺 B站 | [撒旦の频道](https://space.bilibili.com/xxxxxxx) |
+
 ---
-
-![footer](https://media.giphy.com/media/3o6Zt6KHxJTbXCnSvu/giphy.gif)
-
-<p align="center">Made with 🔥 by <b>撒旦</b></p>
